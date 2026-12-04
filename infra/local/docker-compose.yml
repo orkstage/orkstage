@@ -50,7 +50,7 @@ services:
   # RDS and ElastiCache through the Docker socket — local development only: the socket grants
   # the container control of the Docker daemon.
   ministack:
-    image: ministackorg/ministack@sha256:7a30ff0670578e10528b5a9a21e795ef494f96bbc35691c9b0742ea35de71808
+    image: ministackorg/ministack@sha256:bdd080baba64f2062a512dac90398006460ce3a529b348681537a1c32efe36c0
     profiles: ['aws-emulator']
     ports:
       - '4566:4566'
